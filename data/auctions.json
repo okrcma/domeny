@@ -3,7 +3,7 @@
     "https://www.domenovyprohlizec.cz/cs/auctions/export-csv/new/",
     "https://www.domenovyprohlizec.cz/cs/auctions/export-csv/in_auction/"
   ],
-  "updated": "2026-12-12T19:55:22Z",
+  "updated": "2026-12-13T19:20:34Z",
   "columns": [
     "domain",
     "word",
@@ -13,6 +13,20 @@
   ],
   "rows": [
     [
+      "povinnost.cz",
+      "povinnost",
+      11012,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "levny.cz",
+      "levný",
+      7435,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
       "sehnat.cz",
       "sehnat",
       5061,
@@ -20,11 +34,18 @@
       null
     ],
     [
-      "odvolat.cz",
-      "odvolat",
-      3090,
-      null,
-      "2026-12-12T20:00:00Z"
+      "cestujici.cz",
+      "cestující",
+      4605,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "kostka.cz",
+      "kostka",
+      2869,
+      "2026-12-28T11:00:00Z",
+      null
     ],
     [
       "pruvod.cz",
@@ -37,8 +58,8 @@
       "prales.cz",
       "prales",
       1757,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "paka.cz",
@@ -62,6 +83,13 @@
       null
     ],
     [
+      "zitrek.cz",
+      "zítřek",
+      1146,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
       "kohout.cz",
       "kohout",
       1066,
@@ -73,6 +101,13 @@
       "lopatka",
       1064,
       "2026-12-26T11:00:00Z",
+      null
+    ],
+    [
+      "radikal.cz",
+      "radikál",
+      809,
+      "2026-12-28T11:00:00Z",
       null
     ],
     [
@@ -111,10 +146,24 @@
       null
     ],
     [
+      "masny.cz",
+      "masný",
+      353,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
       "risk.cz",
       "risk",
       276,
       "2026-12-22T11:00:00Z",
+      null
+    ],
+    [
+      "inverze.cz",
+      "inverze",
+      233,
+      "2026-12-28T11:00:00Z",
       null
     ],
     [
@@ -158,13 +207,6 @@
       98,
       "2026-12-18T11:00:00Z",
       null
-    ],
-    [
-      "subdodavka.cz",
-      "subdodávka",
-      93,
-      null,
-      "2026-12-12T20:00:00Z"
     ],
     [
       "danek.cz",
@@ -296,8 +338,8 @@
       "abonentka.cz",
       "abonentka",
       13,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "mixtura.cz",
@@ -311,6 +353,13 @@
       "zeleninka",
       13,
       "2026-12-27T11:00:00Z",
+      null
+    ],
+    [
+      "mazhaus.cz",
+      "mázhaus",
+      13,
+      "2026-12-28T11:00:00Z",
       null
     ],
     [
@@ -331,8 +380,8 @@
       "nulla.cz",
       "nulla",
       11,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "bandicka.cz",
@@ -342,4715 +391,1859 @@
       null
     ],
     [
-      "7-hydroxymitragynin.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "7-oh.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "7hydroxymitragynin.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "7oh.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "8087.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "aatools.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "abcfitness.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "acondcentrumplzen.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "acondcentrumpraha.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "admuncher.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "advokat-krysl.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "adzio.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "aichytrak.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "ajurvedajogaprozeny.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "aktivacekundalini.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "aktivniprofil.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "albertkuncice.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "alonashechter.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "alpharecruiter.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "am-cisticitechnika.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "am-oleje.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "amcisticitechnika.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "amforyterakota.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "amoleje.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "andrea-koucink.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "antikcerman.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "antikmag.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "apakzenerostou.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "asistentka-misa.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "astrologiaafengshui.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "astromapauspechu.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "ataxosocialinsider.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "auto-deluxe.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "autopojistenibrno.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "aviroom.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "awisuklid.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "az-terra.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "badb.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "banoco.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "bddolnojircanska.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "bdformankova.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "beautysvet.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "benesaci.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "biohackcode.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "bokking.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "bootleart.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "botanica-coffeetruck.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "bridgetomarket.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "buildmania.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "buykratom.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "candleart.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "carservicejohnybrno.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "casobot.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "cestovni-pojisteni-on-line.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "chatabianca.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "chataceskestredohori.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "chelgu.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "citroen-kralupy.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "cleaningladies.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "cnc-soustruzeni-dreva.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "cncsoustruzenidreva.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "co-roste.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "cola-loka.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "core-etn.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "core-etnetera.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "coreetnetera.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "coretnetera.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "coroste.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "culkahome.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "cz-f.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "dakoyas.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "dantour.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "denisam.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "denko.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "deskoma.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "diamondspa-bar.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "dj3dtisk.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "dnyaikh.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "domobyt.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "dopreduweb.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "dovolenanafarme.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "drevolandia.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "drevolandie.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "dukla166.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "e-source.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "eclairs.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "eipr.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "em22tr.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "emmeci.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "energienaprimo.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "energiezprvniruky.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "enjoywineandsea.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "eshopmagazin.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "essorio.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "etn-core.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "etnetera-core.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "etneteracore.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "etnetracore.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "europeclass.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "eurostropy.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "eurozavesy.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "everinvest.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "fajnkalendar.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "fcidogshows.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "finfor.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "fireandcalm.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "firemni-pomoc.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "fiser-kvetiny.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "fishbook.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "fixtom.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "fny.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "fotbalovykempmojmirachytila.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "fotovideocasting.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "foxem.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "frenchbloom.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "fuger.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "fugerbeer.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "gasluk.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "gatoradelahev.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "gcopy.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "genesisfx.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "getaura.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "getoptics.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "ggez.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "glassbeads.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "glassmech.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "gmn.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "greenday-coverz.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "gringott.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "gruska.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "heliosmedia.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "herba-nutrition.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "hiermann.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "hino.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "hledamdulu.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "hlinena-krasa.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "hodinova-vnucka.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "homeschoolplus.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "hydropot.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "hymenoplastyk.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "hyperbot.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "i-povolenka.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "i-povolenky.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "ilabotech.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "imextours.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "injet.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "injetenergy.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "interierycukrarenakavaren.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "ipovolenka.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "ipovolenky.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "jakjezdim.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "jaksevyrabieclairs.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "jaksevyrabizmrzlina.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "janaajirka.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "jaroslav-dokulil.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "jdevel.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "jebao.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "jhenergo.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "jidelnicekai.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "jizdomatpoint.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "jm-projekt.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "jogaprozeny.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "johnconsulting.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "jukebox-prodej.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "jukeboxnaprodej.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "just-zipit.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "kalendare-adventni.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "kalkulator-zivotniho-pojisteni.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "kamagra-obchod.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "kancelare-videnska.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "kancelarevidenska.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "karelsnopek.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "katalog-pornoherecek.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "kavarnaesperanto.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "kdtf.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "keramikasudovi.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "ketostrava.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "kingin.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "kndorty.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "koristudio.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "kotatkopetr.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "kouzlohracek.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "kratom-cz.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "kratom-kratom.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "kratom-white.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "kratomius.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "kratomkratomonline.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "kratomland.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "kratomnow.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "kratompro.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "kratomsick.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "kratomstore.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "kratomwhite.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "kristynkahracky.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "krovaci.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "kudrnatedevce.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "kulatynesmysly.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "kulisciseberou.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "kundaliniactivation.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "kurzrobotiky.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "kvalitnizavesy.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "kypr-nemovitosti.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "labska-chata.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "languageassurance.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "lasertrutnov.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "laskaveveci.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "laskavybazar.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "lbcmusic.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "lecbasuchehooka.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "leferme.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "legalpraha.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "lekcetanceonline.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "lenkamickovafoto.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "leto2026.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "levnezavesy.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "lezataosmicka.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "lidovciveseli.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "loopearplugs.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "lucernaolomouc.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "luxusnikravata.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "majstrio.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "maledivybezfiltru.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "maliribest.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "malirstviliberec.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "malujeme-intuitivne.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "mametonahacku.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "manidoro.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "manigroup.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "manz-reality.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "manzelska-krize.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "mapin.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "martypet.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "masaze-reni.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "masazeodmirky.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "matchless.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "mathking.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "medboziskala.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "mediabazar.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "medzvicova.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "megahrad.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "megakissparty.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "metaorion.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "meteo-lukavice.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "meteo-orlicke-hory.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "mich-arch.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "milleniumas.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "mindio.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "mindsetskills.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "missmetalshop.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "mistr-chladar.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "mits.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "mn-clean.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "mnaucast.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "mnclean.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "moderni-psychoterapie.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "mojevzpominky.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "motorealitak.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "mr-youngtimer.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "nahratsoubor.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "naradiubohouska.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "nasedacice.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "nejlepsiparty.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "nejuklidpraha.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "nejvickratom.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "nordl-eshop.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "oballevne.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "ocibezstavy.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "oddluzenivhradci.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "ok-pk.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "okarina.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "ondrej-malina-trener.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "onlinepojisteni-pojistenivozidel.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "ontheside.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "otafuku.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "overenereality.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "palekosystem.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "parfem-refan.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "partnera.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "partnerska-krize.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "pedikuraprachatice.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "peknascena.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "penzionalpina.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "penzionstarohorska.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "perla-brno.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "ph-human.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "philodendron.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "physiodogcenter.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "pickupservice.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "plattezaskutecnourychlost.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "pltopeni.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "plynnaprimo.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "plynzadobroucenu.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "pm-obchod.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "pohostinecroudne.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "pojisteni-do-zahranici.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "pojisteni-sillet.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "pojisteni-zodpovednosti.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "postopachduse.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "potopa2519.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "pozemky-zahlinice.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "pozemkyuhriste.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "prestoninvestment.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "prexo.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "prohlavu.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "projekt-okruzni.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "protlaky-bula.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "proudnaprimo.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "proudzprvniruky.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "psychoterapie-moderne.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "pubinno.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "pujcovnamotocyklupraha.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "pujcovnaprivesupraha.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "quick-l.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "quickbite.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "rabinuvsenk.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "rahyservis.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "ranolot.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "rapovyseznam.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "realitnikamarad.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "realnebydleni.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "redsocksorchestra.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "rekas.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "rent-cars.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "rerere.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "restauracebogota.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "reverens.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "ridgebackcavalon.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "rnplus.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "roosters.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "rozhlednyvcr.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "ruckzuck.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "rvmedical.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "ryclost.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "samsungtelefony.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "saxun.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "seakayakovaskola.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "sedativa.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "sekshop.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "sepsemmebavisvet.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "sklip.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "sklipekglosovi.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "skmedia.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "skutrypeugeot.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "skybet.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "slapkafe.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "sledovanigps.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "sluzbypc.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "smartbrewery.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "smontujemezavas.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "spacektenis.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "spanelskyapartman.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "spankovyterapeut.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "spimjakomedved.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "splnitelnasnu.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "sportovni-podlaha-sportec.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "sportovni-podlahy-sportec.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "srteam.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "staravila.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "stepankafilip.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "stopkybersikane.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "strechyfalcved.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "studiora.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "suchdolsrdcem.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "superkrab.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "taksorry.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "tamau.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "tenmanyabrno.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "terav.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "themeparkczechrepublic.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "togetherinartgarden.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "togetheringarden.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "tourdebeers.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "tpkovani.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "tvoriveaktivity.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "twse.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "u3kocek.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "ultimateapple.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "vaclavice.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "vbtag.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "vdovy.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "verejnezpravodajstvi.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "vexscripts.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "viden-ubytovani.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "vinoteka-u-kajetanka.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "viwatek.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "vizetv.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "vlakdoistanbulu.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "vlnatex.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "voltaikavsem.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "vonbleker.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "vsepromotorkare.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "vzahradkach.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "vzdyckysimkovi.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "wealthtradersuniversity.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "whitekratom.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "wistdental.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "woltu.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "zavlaha-zavlahy.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "zdravilubakarasova.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "zelenyplacek.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "zelenyudel.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "zemnipracevysocinajih.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "zenajelaska.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "zivotni-pojisteni-srovnani.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "zlavojedlo.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "znackovysvet.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "znsport.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
-      "zreality.cz",
-      null,
-      null,
-      null,
-      "2026-12-12T20:00:00Z"
-    ],
-    [
       "5let.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "afropesss.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "aidrmax.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "aizin.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "amesreiter.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "anezka-jonas.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "astrologialucia.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "back-stage.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "backstageagency.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "backstager.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "barbershop-society.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "barbershopsociety.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "bavimesvet.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "beerislife.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "beroun-zavadilka.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "bethart.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "bontisk.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "briandtcg.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "bulharskoapartmany.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "bullion-bank.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "bullion-banka.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "bullionbank.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "bullionbanka.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "business-automatizace.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "bystrckelisty.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "caktest.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "carharttworkwear.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "cestastarim.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "cestovanidousa.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "chilinest.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "chlapska-republika.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "chlapskarepublika.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "chytam-ryby.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "clstav.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "continentalgroup.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "coraltour.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "craftart.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "darebox.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "darkove-poukazy-hned.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "dekorace-aligator.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "dekoracezdi.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "dentavize.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "derette.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "detska-republika.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "detskarepublika.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "detskepodcasty.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "dialogforumvrt.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "digitalnistrateg.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "dknutri.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "dlouhodobyduchodovyprodukt.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "dlouhodobyduchodovyucet.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "dlouhodobyinvesticniucet.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "dlouhodobypenzijniprodukt.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "dlouhodobypenzijniucet.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "dlouhodobyprodukt.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "dokolakolemtest.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "dokolecka-eshop.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "doly-bikers.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "dr-locks.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "dreamspire.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "drevo-europe.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "drevopellets.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "duchodovyinvesticniucet.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "duchodovyprodukt.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "duchodovyucet.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "dzstyle.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "e-filson.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "ecotruck.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "ekomodular-development.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "electrictruck.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "empritek-shop.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "et2010.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "eugy.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "evaedler.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "exoactive.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "exofit.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "expresppf.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "fashion4lady.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "fcgb.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "feelkouty.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "feinvest.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "fendler.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "ferma.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "fervejce.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "financewinwin.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "firmelle.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "flexibuild.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "freshroses.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "futuru.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "futuruenergy.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "gapron.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "golden-house.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "goldx.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "gymnazium-integra.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "happysite.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "hodinovymanzelpavelkudla.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "hoobuy.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "horni-sucha.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "hotel-louny.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "hracky-dekorace.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "hrygame.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "ifrp.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "ikap2inovace.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "ikomiks.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "industryai.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "investicniduchodovyprodukt.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "investicnipenzijniprodukt.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "issa-creative.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "it-plat.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "it-platy.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "italianonacesty.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "jaknamenopauzu.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "jaknawebflow.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "jakubprasivka.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "jenad.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "jhzp.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "jinadimenze.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "jumptopup.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "kadernictvikrizanov.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "klingerova.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "kobercebarnetova.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "krasivo.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "kukros.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "kytickyodtlapicky.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "laseragent.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "ligrand.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "losemil.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "luumu.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "maixnerovi.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "maminavarecka.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "masterwok.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "mechovyobraz.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "mgbroker.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "milano-pro-sport.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "miluskydobroty.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "mini-darky.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "mobilnichata.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "modernhosting.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "modernihosting.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "mojekolmi.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "money-cloud.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "monopral.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "mythen2.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "n8nagent.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "n8nworkflow.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "nedelektrogeneratory.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "nedgenerators.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "netfish.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "netwarking.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "nivelite.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "novosadska9.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "obchod-bilydum.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "oceanview.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "olizni.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "olmermail.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "onlinelozisko.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "ostabox.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "ottocopy.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "paladinshockey.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "paloncyai.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "penzijni-ucet.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "penzijniinvesticniprodukt.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "penzijniinvesticniucet.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "penzijniprodukt.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "pidi-darky.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "pivojakodarek.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "pobytnalouce.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "pocitharmonie.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "pod-jedlovou.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "podcastyprodeti.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "policiezabreh.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "pralinkovna.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "pretty-lili.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "pripravanastari.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "priwiyan.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "problovice.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "probor.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "produktnastari.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "proficerpadlo.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "profitherapy.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "proholysov.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "prohorazdovice.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "prohorsovskytyn.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "prokaznejov.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "prosusici.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "prouctovani.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "provazenirodicovstvim.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "psvykrajovatka.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "qct.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "qiyuan.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "qmodular.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "quario.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "radkapozarova.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "rdms.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "realme.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "renovace-totzauer.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "renuelife.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "republika-damska.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "republika-pro-chlapy.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "republika-pro-damy.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "republikadamska.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "republikaprochlapy.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "republikaprodamy.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "resultship.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "revivalgang.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "revolution-train.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "rosetime.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "roulettino-casino.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "roulettinobonus.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "roulettinocasino.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "rozumna-pujcka.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "sctrend.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "sdilek.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "sempertech.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "sitibrona.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "skladka-bustebrad.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "skladynadosah.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "smautoservis.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "solary-hranice.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "solaryhranice.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "spingranny-casino.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "stavimesmirhausem.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "store-riders.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "sushi-upgrade.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "svetskrystaly.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "svickarna-latran.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "svickystylove.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "svitservis.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "svobodavojtech.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "tapcard.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "teamservis.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "teslabiohealing.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "thefuelsociety.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "timberella.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "tipy-pro-deti.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "tiskovinynaklic.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "tomaspesek.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "topral.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "tosnadne.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "totaldrinks.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "trpkareality.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "tvujstart.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "ubytovanibilina.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "ubytovaniknl.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "ufarmarekarvina.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "veezhiva.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "vegusto.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "veraya.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "vikipatrik.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "virtualni-zavody.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "vojenskavybava.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "vojta-hrbacek.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "voksknapcova.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "vykrajovatkaps.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "vymalujtriko.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "vypujcsi.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "wigo-mobility.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "wood-pellets.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "wpclick.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "wpklik.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "yourloftdesign.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "zabezpeceninastari.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "zavbus.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "zhuuzho.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "zpasgroup.cz",
       null,
       null,
-      "2026-12-13T11:00:00Z",
-      null
+      null,
+      "2026-12-13T20:00:00Z"
     ],
     [
       "10ks.cz",
@@ -52692,6 +49885,3758 @@
       null,
       null,
       "2026-12-27T11:00:00Z",
+      null
+    ],
+    [
+      "0102.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "1longevity.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "2233.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "2mex.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "365appletriku.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "7xbus.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "aest.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "ag-outlet.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "agentura-s.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "agnisoul.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "ajadvance.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "akdonutil.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "akte.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "albaniautour.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "alenkamirecko.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "ales-kuda.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "alewerans-logistics.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "alfamama.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "amraprint.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "annapolo.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "apartman-bezpodminecnalaska.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "apartmany-chorvatsko-ubytovani.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "apartmany-kladruby.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "arowanky.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "artemis-webdesign.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "artmedix.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "autavobraze.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "automatybezregistrace.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "automyckacb.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "autoservis-zavas.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "autoserviskraluvdvur.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "babickavkuchyni.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "babor-olomouc.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "badmintonforza.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "bagr-plzen.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "bankovniklic.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "barbraspirit.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "batery-bike.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "battery-bike.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "batterybike.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "baustore.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "be-kind.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "beddream.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "behame-okolim.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "behameokolim.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "behappy-shop.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "benavente.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "beyondczech.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "bicombiyond.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "biometricke-systemy.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "biometrickesystemy.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "biopeya.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "blvdbh.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "bonusmanie.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "bookat.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "bosik.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "boulesecondhand.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "bpkalkulacka.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "brandbuff.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "brexee.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "bridok.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "brinda.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "brusirnapp.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "camellie.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "celorocniblesak.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "cestahavire.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "cfai.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "chytamolej.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "chytravyroba.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "chytreprocvicovani.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "chytrytalir.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "cinkame.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "cl9.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "clovekatyden.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "coincetrum.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "complex-energy.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "coolapp.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "coopqr.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "costa-paradiso.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "crazylittlethings.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "crowdigitaldemo.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "czbalans.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "czechfotoforum.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "dabramedia.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "damekemp.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "danholanek.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "dareckovac.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "datfood.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "dekm.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "demo-green.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "dentalni3dtisk.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "diamondverse.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "dnyaivesporce.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "dogvibe.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "doldyruksaky.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "domacichlazenaamrazenajidlasvysociny.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "domacigrunt.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "domatyka.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "dotacevklidu.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "dotek-draka.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "dotpaintingshop.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "double-food.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "dovolenakena.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "dovolenamaroko.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "dravixen.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "dulaivana.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "dumnabytkusvarc.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "easylanguagesin.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "ebuy.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "ecsonwaldes.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "elamidesign.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "elektrinazakacku.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "emessports.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "erekse.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "etamp.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "eticka-skola.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "etikaprodeti.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "eurohubdays.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "eventboard.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "everwind.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "exclusia.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "fajndr.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "fightingpower.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "financnirestart.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "financnizmena.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "fingy.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "firmix.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "fitnow.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "fkkomarno.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "folklorniakce.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "fortunahotels.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "fotokarel.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "foxmind.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "foxon-automation.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "fpsolutions.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "fr-zachranaricl.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "ftrp.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "funzy-bets.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "fyzicka-ochrana.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "g2salon.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "galbani-soutez-italie.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "gapstavby.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "gearselect.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "geox-zlin.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "getuexpert.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "giftidea.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "givingback.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "glaukom2026.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "globcontext.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "goldbaum.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "golfin.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "havirov-tapety.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "havirovtapety.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "hejnicinvestment.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "historieprahy.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "histree.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "horkykroky.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "hornickemuzeum.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "hotelovkaopava.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "houboverecepty.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "houpa.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "hrackyorlik.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "humaninside.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "huntastic.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "huntersoutlet.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "hurrycane.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "hyby.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "hypermail.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "identitamesta.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "igb.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "iirozhlas.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "indota.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "industry4.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "inkoo.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "internetu.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "investing.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "irtechnik.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "isolate.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "it-inzerce.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "jack-russel-terier.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "jahnova.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "jakzhubnoutboky.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "janaabrlova.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "janarovna.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "jednabanka.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "jenjeden.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "jerabnickeprace-breclav.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "jezdecky-bazar.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "jezdeckybazar.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "jidelnaproku.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "jkgroupco.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "jknitting.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "jsem-doma.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "jsemdoma.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "jurasova.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "kant-pc.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "karak.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "karelvachek.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "karikatury-loutky.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "kartonart.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "kavarna-alex.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "kereplzen.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "kici.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "klientiprostavebniny.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "klubinkys.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "klucizvysky.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "knomobags.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "kodai.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "kokacek.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "kolostore.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "kominictvionvi.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "kontejnery-ostep.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "kostrinska579-581.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "koszilova.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "krabik.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "kreativni-inzenyrka.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "krkonosska-chalupa.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "kronika-servis.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "kronikaservis.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "kronotex.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "kukimuki.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "kurzyvarenipiva.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "kymdychamzijem.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "labaratory.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "lalaboom.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "lasvegasautomaty.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "lasvegasblackjack.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "lasvegaspoker.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "lasvegasruleta.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "lavandin.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "ld-truhlarstvi.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "lekarnauhute.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "letsfly.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "libfit.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "lidecesti.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "lifora.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "lightcage.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "livedesign.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "lobbyfy.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "login-seznam.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "longefit.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "lookwell.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "loop-earplugs.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "lopa.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "lucierimska.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "luxlac.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "luxusni-flakony.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "macbros.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "magiuscasino.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "makapela.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "maobuv.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "marnamatka.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "martinasestani.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "maruko.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "mathb-automower.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "maxizabava.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "maxpromotion.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "maxusmotors.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "mayoralcandles.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "mediclinicpro.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "menstruacnikalisekyuuki.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "michalchocholaty.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "mimino-kocarky.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "mip2000.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "miramotivation.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "mivo.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "mladsi-oblicej.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "mlaskoviny.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "mmoshop.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "mocpenezvcesku.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "modernipoutnice.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "moimoimoi.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "mojan.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "mojesbirky.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "monoclanky.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "montyhorumy.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "mostbet-cazino.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "mrpepa.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "mujrizek.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "muz24.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "mwrenewables.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "my-domain.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "myeliobchod.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "mypearl.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "mysliveckeodevy.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "mzdovy-specialista.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "nabpk.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "nacenitauto.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "navlastnidusi.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "navlneikigai.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "nealko-vino.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "nebojjsemvpohode.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "nejvyhodnejsi-nemovitosti.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "nerealno.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "nestreal.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "neurocrine.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "neviditelnevareni.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "neweffect.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "nomex.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "number10.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "numberten.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "nutricosmetics.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "nutrilum.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "o-clean.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "obchod-apple.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "obobo.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "odkupveci.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "olomouc-hodinovy-manzel.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "one-job.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "onebank.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "onejob.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "opravadoma.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "orlikhracky.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "osesan.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "osliknacestach.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "oson.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "ostep-gardens.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "ostep-zahrady.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "otisk-kridel.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "outletarena-chachar.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "pack-chips-service.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "paletas.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "papirovyraj.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "paralllel.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "parapetysova.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "parcelsync.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "pdfnastroje.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "penzion-neplachov.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "penzionhermes.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "penzionnapivovare.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "pestujtejednoduse.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "petra-rezka.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "petraslamova.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "petronius.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "pistkovareality.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "pivni-pout.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "plosinavplzni.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "plzenskytravnik.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "pneu-stribro.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "pneuservis-aditum.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "pneuservis-stribro.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "pneuservisstribro.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "pneustribro.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "podtaktovkou.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "pointcodex.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "pojistene.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "pokojiczech.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "poliupdate.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "ponascisto.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "poradnabalance.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "potahynasedacisoupravy.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "poulicniosvelteni.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "ppmk.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "ppmkgroup.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "ppmkholding.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "praguebuildering.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "preggie.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "pregie.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "prestoncapital.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "prezvieratka.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "pribehovnik.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "prijednafaery.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "prijmacky.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "procesovani.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "promestaaobce.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "promptyai.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "proohrobec.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "propriety.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "prumyslove-osvetleni.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "prumyslovesvetlo.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "pruvodcemmalychdetikecteni.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "psisen.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "psiskola-alik.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "pujckaforever.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "qmr.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "realitiq.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "realityrenta.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "reklamni-stojany.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "rekultivaceplzen.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "remeion.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "rentat.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "residenzia.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "rmig-automotive.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "rmigautomotive.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "roadstar.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "robertkiyosaki.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "rockovy-bazar.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "rockovybazar.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "rollingslots.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "roubenkapodpradedem.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "rozlucka-se-svobodou.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "rozmital.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "ruletazadarmo.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "sabich.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "salonwendy.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "sarapraha.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "sauro.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "sauzo.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "scanwise.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "secureway.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "seggs.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "sekackyplzen.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "self-love-coach.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "seniorlifeplus.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "seolinks.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "sex-top.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "sezenu.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "shani.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "shitnotes.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "showinthecity.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "skinpathy.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "skladovaci-box.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "skladovaci-boxy.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "sladkydar.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "sladovny.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "slaskoukedrevu.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "slotuna.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "slust.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "socialwave.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "sodp.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "somiro.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "sotury.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "spaauto.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "spoluonline.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "spostrans.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "stavebniny-stehlik.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "stavebnipraceklr.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "stromky3d.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "stromy-ostep.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "stromy-plzen.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "sumavskepeletky.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "supa-bet.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "suvaznudli.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "svatbasvobodovi.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "svobodaacademy.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "sympria.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "syslova.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "taborvlcaci.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "tacticalairsoftground.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "tanecnikonstelace.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "tapety-havirov.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "tapetyhavirov.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "tapigo.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "technics.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "tepelne-cerpadlo-mitsubishi.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "tepelnecerpadloproseniory.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "tepovacehned.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "terapie-straznice.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "terapiecestou.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "terezamoravia.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "terezanesvadbova.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "teslanasvatbu.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "tinnitus-metal.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "tlapkovevzpominky.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "tommyklima.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "topitalie.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "toppskarticky.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "torgo.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "trava4ever.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "travnikplzen.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "trh-it.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "tumartin.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "tyli.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "tysta.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "ucetnivhradci.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "ucetnivpraze.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "uctujsi.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "udrzbazahrad-ostep.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "ugdmedia.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "uinfo.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "ukuklu.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "umely-vanocni-stromecek.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "umuzikanta.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "unikovkasaw.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "universal.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "universalprague.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "usalku.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "vai.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "vencitpejskadoma.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "verejneosvelteni.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "veverka-zalud.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "vgtag.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "vicnezhokej.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "viino.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "vintagekabinet.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "virelo.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "virtualniam.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "vjdivas.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "vladimirahanusova.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "vladimirsveda.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "vodaklight.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "volmar.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "vuts-identity.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "vykopy-ostep.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "vykupgramo.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "vykupujemediamanty.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "vyletzahranice.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "vyrobenosrdcem.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "vzdelavaniosveta.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "vzdysik.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "warninghandle.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "web-dev-sf.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "wexia-test.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "wildtokyo.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "wkfm.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "wkfmgr.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "workbalance.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "workflowmanager.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "xrayapp.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "yesbejby.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "yime.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "yourcraft.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "zahradaplzen.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "zahradni-nabytek-z-masivu.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "zahradniciplzen.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "zahrady-ostep-plzen.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "zahrady-plzen.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "zameckacokoladovna.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "zamekmartinice.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "zateplovanisova.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "zauctujsi.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "zazitkova.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "zdravaboticka.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "zdravotniaplikace.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "zelenplzen.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "ziskejprovizi.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "zlatodoro.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "zlinholdings.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "zmenapohledu.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "zsbarronline.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "zshrabetice.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "zteri.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "zuzanko.cz",
+      null,
+      null,
+      "2026-12-28T11:00:00Z",
+      null
+    ],
+    [
+      "conex-system.cz",
+      null,
+      null,
+      "2026-12-29T11:00:00Z",
+      null
+    ],
+    [
+      "filtry-vody.cz",
+      null,
+      null,
+      "2026-12-29T11:00:00Z",
+      null
+    ],
+    [
+      "kanalove-radiatory.cz",
+      null,
+      null,
+      "2026-12-29T11:00:00Z",
       null
     ]
   ]
